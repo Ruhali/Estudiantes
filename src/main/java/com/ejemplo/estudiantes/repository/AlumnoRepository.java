@@ -1,0 +1,7 @@
+package com.ejemplo.estudiantes.repository;
+
+import com.ejemplo.estudiantes.model.Alumno;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface AlumnoRepository extends JpaRepository<Alumno, Long> {
+}
